@@ -1,0 +1,12 @@
+{
+  "decomp_fixture": {
+    "needs": [
+      {"role": "desk", "subcategory": "desk", "semantic_need": "height-adjustable standing desk for home office", "required": true, "category": "office"},
+      {"role": "chair", "subcategory": "chair", "semantic_need": "ergonomic office chair with lumbar support", "required": true, "category": "office"},
+      {"role": "monitor", "subcategory": "monitor", "semantic_need": "4K USB-C monitor for productive work", "required": false, "category": "electronics"},
+      {"role": "keyboard", "subcategory": "keyboard", "semantic_need": "wireless keyboard for desktop setup", "required": false, "category": "electronics"},
+      {"role": "mouse", "subcategory": "mouse", "semantic_need": "wireless ergonomic mouse for office use", "required": false, "category": "electronics"}
+    ]
+  },
+  "explain_fixture": "Your home office bundle includes a standing desk, ergonomic chair, 4K monitor, wireless keyboard, and mouse for a productive work-from-home setup."
+}

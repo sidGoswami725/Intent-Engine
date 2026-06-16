@@ -1,0 +1,13 @@
+{
+  "decomp_fixture": {
+    "needs": [
+      {"role": "tent", "subcategory": "tent", "semantic_need": "lightweight 2-person camping tent for outdoor trips", "required": true, "category": "outdoor"},
+      {"role": "sleeping_bag", "subcategory": "sleeping_bag", "semantic_need": "3-season sleeping bag for camping", "required": true, "category": "outdoor"},
+      {"role": "stove", "subcategory": "camping_stove", "semantic_need": "portable camping stove for cooking outdoors", "required": false, "category": "outdoor"},
+      {"role": "backpack", "subcategory": "backpack", "semantic_need": "hiking daypack for carrying camping gear", "required": false, "category": "outdoor"},
+      {"role": "headlamp", "subcategory": "headlamp", "semantic_need": "rechargeable headlamp for night visibility at camp", "required": false, "category": "outdoor"},
+      {"role": "water_filter", "subcategory": "water_filter", "semantic_need": "portable water filter for safe drinking on the trail", "required": false, "category": "outdoor"}
+    ]
+  },
+  "explain_fixture": "Your camping bundle includes a tent, sleeping bag, stove, backpack, headlamp, and water filter for a complete outdoor camping setup."
+}

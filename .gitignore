@@ -1,0 +1,41 @@
+# ── Secrets (NEVER push these to GitHub) ──────────────────────────────────────
+.env
+.env.*
+!.env.example
+token.json
+credentials.json
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-log.txt
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Large generated artifacts (regenerate locally; too big for git) ────────────
+backend/app/catalog/embeddings.json

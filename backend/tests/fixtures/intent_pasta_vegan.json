@@ -1,0 +1,17 @@
+{
+  "source": "typed",
+  "raw_input": "pasta for 4 tonight, one veg",
+  "goal_type": "recipe",
+  "category": "grocery",
+  "attributes": {"dish": "pasta", "template_id": "recipe_pasta_pomodoro"},
+  "constraints": {
+    "budget_total": 30.0,
+    "currency": "USD",
+    "dietary": ["vegan"],
+    "servings": 4,
+    "deadline": "tonight",
+    "compatibility_target": null
+  },
+  "owned_items": [],
+  "urgency": "high"
+}

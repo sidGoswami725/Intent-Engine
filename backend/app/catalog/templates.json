@@ -1,0 +1,139 @@
+[
+  {
+    "template_id": "recipe_pasta_pomodoro",
+    "type": "recipe",
+    "servings_base": 2,
+    "slots": [
+      {"role":"pasta","subcategory":"pantry_staples","qty_per_serving":125,"unit":"g","required":true,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"sauce","subcategory":"pantry_staples","qty_per_serving":200,"unit":"g","required":true,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"oil","subcategory":"pantry_staples","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"aromatics","subcategory":"pantry_staples","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"cheese","subcategory":"pantry_staples","qty_per_serving":20,"unit":"g","required":false,"dietary_substitutions":{},"category":"grocery"}
+    ]
+  },
+  {
+    "template_id": "recipe_pasta_bolognese",
+    "type": "recipe",
+    "servings_base": 4,
+    "slots": [
+      {"role":"pasta","subcategory":"pantry_staples","qty_per_serving":100,"unit":"g","required":true,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"sauce","subcategory":"pantry_staples","qty_per_serving":100,"unit":"g","required":true,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"oil","subcategory":"pantry_staples","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"aromatics","subcategory":"pantry_staples","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"cheese","subcategory":"pantry_staples","qty_per_serving":15,"unit":"g","required":false,"dietary_substitutions":{},"category":"grocery"}
+    ]
+  },
+  {
+    "template_id": "recipe_arrabbiata",
+    "type": "recipe",
+    "servings_base": 2,
+    "slots": [
+      {"role":"pasta","subcategory":"pantry_staples","qty_per_serving":125,"unit":"g","required":true,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"sauce","subcategory":"pantry_staples","qty_per_serving":200,"unit":"g","required":true,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"oil","subcategory":"pantry_staples","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"aromatics","subcategory":"pantry_staples","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"grocery"}
+    ]
+  },
+  {
+    "template_id": "single_item",
+    "type": "single_item",
+    "servings_base": null,
+    "slots": [
+      {"role":"item","subcategory":"","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{}}
+    ]
+  },
+  {
+    "template_id": "kit_travel",
+    "type": "kit",
+    "servings_base": null,
+    "slots": [
+      {"role":"packing_cube","subcategory":"packing_cube","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"travel_bags"},
+      {"role":"toiletry_bag","subcategory":"toiletry_bag","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"travel_bags"},
+      {"role":"umbrella","subcategory":"umbrella","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"travel_bags"},
+      {"role":"luggage_lock","subcategory":"luggage_tag_lock","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"travel_bags"},
+      {"role":"earphones","subcategory":"earbuds","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"audio_video"},
+      {"role":"protein_bars","subcategory":"protein_bars","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"coffee","subcategory":"coffee","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"grocery"}
+    ]
+  },
+  {
+    "template_id": "kit_running",
+    "type": "kit",
+    "servings_base": null,
+    "slots": [
+      {"role":"water_bottle","subcategory":"water_bottle_sport","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"outdoor_sports"},
+      {"role":"earphones","subcategory":"earbuds","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"audio_video"},
+      {"role":"resistance_band","subcategory":"resistance_band","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"outdoor_sports"},
+      {"role":"jump_rope","subcategory":"jump_rope","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"outdoor_sports"},
+      {"role":"fitness_tracker","subcategory":"fitness_tracker","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"mobile_wearable"},
+      {"role":"protein_supplement","subcategory":"protein_supplement","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"outdoor_sports"}
+    ]
+  },
+  {
+    "template_id": "rain_essentials",
+    "type": "kit",
+    "servings_base": null,
+    "slots": [
+      {"role":"umbrella","subcategory":"umbrella","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"travel_bags"},
+      {"role":"snacks","subcategory":"snacks","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"coffee","subcategory":"coffee","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"grocery"}
+    ]
+  },
+  {
+    "template_id": "snacks_kit",
+    "type": "kit",
+    "servings_base": null,
+    "slots": [
+      {"role":"snacks","subcategory":"snacks","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"protein_bars","subcategory":"protein_bars","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"grocery"},
+      {"role":"beverages","subcategory":"beverages","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"grocery"}
+    ]
+  },
+  {
+    "template_id": "kit_podcast",
+    "type": "kit",
+    "servings_base": null,
+    "slots": [
+      {"role":"microphone","subcategory":"microphone","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"audio_video"},
+      {"role":"headphones","subcategory":"headphones","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"audio_video"},
+      {"role":"audio_interface","subcategory":"audio_interface","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"content_creation"},
+      {"role":"mic_accessory","subcategory":"mic_accessory","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"content_creation"}
+    ]
+  },
+  {
+    "template_id": "kit_content_creation",
+    "type": "kit",
+    "servings_base": null,
+    "slots": [
+      {"role":"creator_lighting","subcategory":"creator_lighting","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"content_creation"},
+      {"role":"microphone","subcategory":"microphone","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"audio_video"},
+      {"role":"ring_light","subcategory":"ring_light","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"content_creation"},
+      {"role":"audio_interface","subcategory":"audio_interface","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"content_creation"},
+      {"role":"camera_bag","subcategory":"camera_bag","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"content_creation"},
+      {"role":"capture_card","subcategory":"capture_card","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"content_creation"},
+      {"role":"stream_deck","subcategory":"stream_deck","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"content_creation"}
+    ]
+  },
+  {
+    "template_id": "kit_photography",
+    "type": "kit",
+    "servings_base": null,
+    "slots": [
+      {"role":"camera_bag","subcategory":"camera_bag","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"content_creation"},
+      {"role":"creator_lighting","subcategory":"creator_lighting","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"content_creation"},
+      {"role":"memory_card","subcategory":"memory_card","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"electronics"},
+      {"role":"ring_light","subcategory":"ring_light","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"content_creation"}
+    ]
+  },
+  {
+    "template_id": "kit_meal_prep",
+    "type": "kit",
+    "servings_base": null,
+    "slots": [
+      {"role":"food_storage","subcategory":"food_storage_wrap","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"kitchen"},
+      {"role":"kitchen_scale","subcategory":"kitchen_scale_timer","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"kitchen"},
+      {"role":"cutting_board","subcategory":"cutting_board","qty_per_serving":null,"unit":null,"required":true,"dietary_substitutions":{},"category":"kitchen"},
+      {"role":"protein_bars","subcategory":"protein_bars","qty_per_serving":null,"unit":null,"required":false,"dietary_substitutions":{},"category":"grocery"}
+    ]
+  }
+]

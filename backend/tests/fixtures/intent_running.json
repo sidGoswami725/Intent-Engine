@@ -1,0 +1,17 @@
+{
+  "source": "typed",
+  "raw_input": "I want to start running",
+  "goal_type": "kit",
+  "category": "fitness",
+  "attributes": {"activity": "running", "template_id": "kit_running"},
+  "constraints": {
+    "budget_total": 200.0,
+    "currency": "USD",
+    "dietary": [],
+    "servings": null,
+    "deadline": null,
+    "compatibility_target": null
+  },
+  "owned_items": [],
+  "urgency": "low"
+}

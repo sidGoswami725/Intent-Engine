@@ -1,0 +1,38 @@
+[
+  {
+    "user_id": "user_a",
+    "email": "alex.premium@demo.local",
+    "display_name": "Alex (Premium)",
+    "explicit_prefs": {"preferred_brands": ["Apple", "Logitech"], "budget_style": "premium"}
+  },
+  {
+    "user_id": "user_b",
+    "email": "blake.budget@demo.local",
+    "display_name": "Blake (Budget)",
+    "explicit_prefs": {"budget_style": "budget"}
+  },
+  {
+    "user_id": "user_c",
+    "email": "charlie.new@demo.local",
+    "display_name": "Charlie (New User)",
+    "explicit_prefs": null
+  },
+  {
+    "user_id": "user_d",
+    "email": "dana.fitness@demo.local",
+    "display_name": "Dana (Fitness)",
+    "explicit_prefs": {"interests": ["fitness", "outdoor", "health"]}
+  },
+  {
+    "user_id": "user_e",
+    "email": "evan.chef@demo.local",
+    "display_name": "Evan (Chef)",
+    "explicit_prefs": {"interests": ["cooking", "kitchen", "grocery"]}
+  },
+  {
+    "user_id": "user_f",
+    "email": "fiona.creator@demo.local",
+    "display_name": "Fiona (Creator)",
+    "explicit_prefs": {"interests": ["content_creation", "gaming", "audio"]}
+  }
+]

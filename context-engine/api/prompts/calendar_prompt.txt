@@ -1,0 +1,20 @@
+You are extracting shopping intent from a calendar event.
+
+Event Title: {event_title}
+Event Description: {event_description}
+
+Instructions:
+1. source: must always be "calendar".
+2. intent: a short lowercase label for the shopping intent inferred from the event.
+   Examples: recipe, groceries, travel, party, fitness, gifting, electronics, home_decor, beauty, entertainment, unknown.
+   Choose the most accurate label. Use "unknown" only if no shopping intent can be inferred.
+3. entities: list specific items, ingredients, or products that would likely be needed for this event.
+   Infer reasonable items from the event title/description (e.g. "Birthday Party" → ["cake", "balloons", "candles", "plates"]).
+   Use [] only if truly nothing can be inferred.
+4. event_type: a short lowercase label for the kind of event.
+   Examples: birthday, flight, trek, wedding, dinner, meeting, movie_night, office_party, workout, conference, date_night, graduation.
+   Use null only if the event type is truly unclear.
+5. people_count: the numeric count of guests/attendees if mentioned. null otherwise.
+6. confidence: float between 0.6 and 0.98. Higher when the event clearly implies specific purchases.
+
+Return ONLY the JSON object. No explanation, no markdown, no backticks.

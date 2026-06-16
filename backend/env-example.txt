@@ -1,0 +1,33 @@
+# --- AWS core ---
+AWS_REGION=ap-south-1
+AWS_ACCESS_KEY_ID=my-key
+AWS_SECRET_ACCESS_KEY=my-key
+
+# --- LLM provider selection (model-agnostic gateway) ---
+LLM_PROVIDER=bedrock            # bedrock | fake | (other configured provider)
+
+# --- Bedrock models ---
+BEDROCK_MODEL_ID=apac.amazon.nova-micro-v1:0
+BEDROCK_EMBEDDING_MODEL_ID=amazon.titan-embed-text-v2:0
+
+# --- DynamoDB (optional hybrid system-of-record) ---
+CATALOG_SOURCE=json             # json (default, demo hot path) | dynamo
+DYNAMODB_PRODUCTS_TABLE=Products
+DYNAMODB_SESSIONS_TABLE=Sessions
+
+# --- S3 (optional snapshots / bulk import) ---
+S3_CATALOG_BUCKET=intent-commerce-assets
+
+# --- Vector / retrieval ---
+VECTOR_INDEX_NAME=itce-in-memory-index
+RETRIEVAL_TOP_K=50
+EMBEDDING_DIM=1024              # set to match your Titan model's output dim
+
+# --- App ---
+API_BASE_URL=http://localhost:8000
+LOG_LEVEL=info
+
+# --- Identity / Personalization (P1) ---
+IDENTITY_SOURCE=json            # json (default, reads seed JSON files) | dynamo
+DYNAMODB_USERS_TABLE=users
+DYNAMODB_ORDERS_TABLE=orders

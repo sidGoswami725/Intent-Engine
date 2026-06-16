@@ -1,0 +1,13 @@
+{
+  "decomp_fixture": {
+    "needs": [
+      {"role": "bed", "subcategory": "bed_frame", "semantic_need": "double bed frame for new apartment bedroom", "required": false, "category": "home"},
+      {"role": "mattress", "subcategory": "mattress", "semantic_need": "comfortable memory foam mattress for sleeping", "required": false, "category": "home"},
+      {"role": "lighting", "subcategory": "lighting", "semantic_need": "smart LED bulbs for ambient apartment lighting", "required": false, "category": "home"},
+      {"role": "rug", "subcategory": "rug", "semantic_need": "large area rug for living room warmth and decor", "required": false, "category": "home"},
+      {"role": "vacuum", "subcategory": "vacuum", "semantic_need": "cordless vacuum cleaner for apartment cleaning", "required": false, "category": "home"},
+      {"role": "microwave", "subcategory": "microwave", "semantic_need": "compact microwave for kitchen reheating", "required": false, "category": "kitchen"}
+    ]
+  },
+  "explain_fixture": "Your moving bundle includes a bed frame, mattress, smart lighting, area rug, vacuum cleaner, and microwave for your new apartment essentials."
+}

@@ -1,0 +1,53 @@
+version: "3.9"
+
+services:
+  # ── Ollama LLM Server ─────────────────────────────────────────────────────────
+  ollama:
+    image: ollama/ollama:latest
+    container_name: context-engine-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:11434/api/tags"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    # Pull the model on first start
+    # To pull a different model: change the entrypoint command
+    entrypoint: ["/bin/sh", "-c", "ollama serve & sleep 10 && ollama pull qwen3:8b && wait"]
+
+  # ── Context Engine API ────────────────────────────────────────────────────────
+  context-engine:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: context-engine-api
+    ports:
+      - "8000:8000"
+    environment:
+      - LLM_PROVIDER=ollama
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - OLLAMA_MODEL=qwen3:8b
+      - LLM_TEMPERATURE=0.1
+      - LLM_MAX_TOKENS=512
+      - LLM_MAX_RETRIES=3
+      - APP_ENV=production
+      - LOG_LEVEL=INFO
+    depends_on:
+      ollama:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  ollama_data:
+    driver: local

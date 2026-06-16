@@ -1,0 +1,17 @@
+{
+  "source": "typed",
+  "raw_input": "my MacBook charger broke",
+  "goal_type": "replacement",
+  "category": "electronics",
+  "attributes": {"device": "MacBook Pro 14 2023"},
+  "constraints": {
+    "budget_total": 80.0,
+    "currency": "USD",
+    "dietary": [],
+    "servings": null,
+    "deadline": null,
+    "compatibility_target": {"connector": "USB-C", "min_wattage": 96}
+  },
+  "owned_items": [],
+  "urgency": "high"
+}

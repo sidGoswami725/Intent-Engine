@@ -1,0 +1,31 @@
+# ── Core Framework ─────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic>=2.10.0
+pydantic-settings>=2.5.0
+
+# ── HTTP Client (Ollama / remote providers) ─────────────────────────────────────
+httpx==0.27.0
+
+# ── Environment & Configuration ─────────────────────────────────────────────────
+python-dotenv==1.0.1
+
+# ── Logging ─────────────────────────────────────────────────────────────────────
+structlog==24.2.0
+
+# ── Testing ─────────────────────────────────────────────────────────────────────
+pytest==8.2.0
+pytest-asyncio==0.23.6
+httpx==0.27.0          # also used as async test client
+
+# ── Linting / Formatting (dev) ──────────────────────────────────────────────────
+ruff==0.4.4
+
+# ── Link Scraping (Magic Link Resolver) ────────────────────────────────────────
+youtube-transcript-api>=1.0.0
+beautifulsoup4>=4.12.0
+
+# ── Google Calendar SDK ────────────────────────────────────────────────────────
+google-api-python-client==2.131.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.0

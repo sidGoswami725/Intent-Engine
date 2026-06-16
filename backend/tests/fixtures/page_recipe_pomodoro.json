@@ -1,0 +1,13 @@
+{
+  "recipe_name": "Spaghetti Pomodoro",
+  "servings": 4,
+  "dietary_flags": ["vegetarian", "vegan"],
+  "ingredients": [
+    {"name": "spaghetti",       "quantity": 400, "unit": "g"},
+    {"name": "canned tomatoes", "quantity": 800, "unit": "g"},
+    {"name": "garlic",          "quantity": 3,   "unit": "cloves"},
+    {"name": "olive oil",       "quantity": null, "unit": null},
+    {"name": "fresh basil",     "quantity": null, "unit": null}
+  ],
+  "owned_items": ["olive oil", "salt", "pepper"]
+}

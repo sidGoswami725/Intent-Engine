@@ -1,0 +1,63 @@
+{
+  "_comment": "Device compatibility rules. Keys are lowercase device name patterns (partial match). Values are the hard-filter requirements the deterministic engine applies.",
+
+  "macbook": {
+    "connector": "USB-C"
+  },
+  "macbook pro 14": {
+    "connector": "USB-C",
+    "min_wattage": 96
+  },
+  "macbook pro 16": {
+    "connector": "USB-C",
+    "min_wattage": 140
+  },
+  "macbook pro 13": {
+    "connector": "USB-C",
+    "min_wattage": 61
+  },
+  "macbook air": {
+    "connector": "USB-C",
+    "min_wattage": 30
+  },
+  "ipad pro": {
+    "connector": "USB-C",
+    "min_wattage": 20
+  },
+  "ipad air": {
+    "connector": "USB-C",
+    "min_wattage": 20
+  },
+  "ipad mini": {
+    "connector": "USB-C",
+    "min_wattage": 20
+  },
+  "iphone": {
+    "connector": "USB-C",
+    "min_wattage": 20
+  },
+  "samsung galaxy s": {
+    "connector": "USB-C",
+    "min_wattage": 25
+  },
+  "samsung galaxy tab": {
+    "connector": "USB-C",
+    "min_wattage": 25
+  },
+  "dell xps": {
+    "connector": "USB-C",
+    "min_wattage": 65
+  },
+  "thinkpad": {
+    "connector": "USB-C",
+    "min_wattage": 65
+  },
+  "surface pro": {
+    "connector": "USB-C",
+    "min_wattage": 65
+  },
+  "surface laptop": {
+    "connector": "USB-C",
+    "min_wattage": 65
+  }
+}

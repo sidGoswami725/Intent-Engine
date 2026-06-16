@@ -1,0 +1,249 @@
+[
+  {
+    "order_id": "ord_a_001",
+    "user_id": "user_a",
+    "timestamp": "2026-01-05T10:00:00Z",
+    "items": [
+      {"product_id": "sku_device_mbp14", "title": "Apple MacBook Pro 14-inch (2023, M3)", "brand": "Apple", "category": "electronics", "subcategory": "laptop", "price": 1999.00, "rating": 4.9},
+      {"product_id": "sku_charger_140w_usbc", "title": "Apple 140W USB-C MagSafe Adapter", "brand": "Apple", "category": "electronics", "subcategory": "charger", "price": 99.00, "rating": 4.8}
+    ]
+  },
+  {
+    "order_id": "ord_a_002",
+    "user_id": "user_a",
+    "timestamp": "2026-01-18T14:30:00Z",
+    "items": [
+      {"product_id": "sku_mouse_wireless", "title": "Logitech M705 Wireless Mouse", "brand": "Logitech", "category": "electronics", "subcategory": "mouse", "price": 39.99, "rating": 4.6},
+      {"product_id": "sku_keyboard_wireless", "title": "Logitech K380 Bluetooth Keyboard", "brand": "Logitech", "category": "electronics", "subcategory": "keyboard", "price": 49.99, "rating": 4.5}
+    ]
+  },
+  {
+    "order_id": "ord_a_003",
+    "user_id": "user_a",
+    "timestamp": "2026-02-02T09:15:00Z",
+    "items": [
+      {"product_id": "sku_device_ipad_pro", "title": "Apple iPad Pro 12.9-inch (2022, M2)", "brand": "Apple", "category": "electronics", "subcategory": "tablet", "price": 1099.00, "rating": 4.8}
+    ]
+  },
+  {
+    "order_id": "ord_a_004",
+    "user_id": "user_a",
+    "timestamp": "2026-02-20T11:00:00Z",
+    "items": [
+      {"product_id": "sku_electronics_webcam_01_logitech_c920_hd_pro_webcam_v1", "title": "Logitech C920 HD Pro Webcam", "brand": "Logitech", "category": "electronics", "subcategory": "webcam", "price": 161.61, "rating": 3.7}
+    ]
+  },
+  {
+    "order_id": "ord_a_005",
+    "user_id": "user_a",
+    "timestamp": "2026-03-10T16:45:00Z",
+    "items": [
+      {"product_id": "sku_office_desk_01_flexispot_e7_standing_desk", "title": "Flexispot E7 Standing Desk", "brand": "Flexispot", "category": "office", "subcategory": "desk", "price": 499.99, "rating": 4.5},
+      {"product_id": "sku_office_chair_01_herman_miller_aeron_chair", "title": "Herman Miller Aeron Chair", "brand": "Herman Miller", "category": "office", "subcategory": "chair", "price": 1599.00, "rating": 4.8}
+    ]
+  },
+  {
+    "order_id": "ord_a_006",
+    "user_id": "user_a",
+    "timestamp": "2026-04-01T13:00:00Z",
+    "items": [
+      {"product_id": "sku_accessories_wallet_01_bellroy_slim_sleeve_wallet", "title": "Bellroy Slim Sleeve Wallet", "brand": "Bellroy", "category": "accessories", "subcategory": "wallet", "price": 79.00, "rating": 4.6},
+      {"product_id": "sku_mouse_wireless", "title": "Logitech M705 Wireless Mouse", "brand": "Logitech", "category": "electronics", "subcategory": "mouse", "price": 39.99, "rating": 4.6}
+    ]
+  },
+  {
+    "order_id": "ord_b_001",
+    "user_id": "user_b",
+    "timestamp": "2026-01-08T09:00:00Z",
+    "items": [
+      {"product_id": "sku_charger_60w_usbc", "title": "Generic 60W USB-C Charger", "brand": "Generic", "category": "electronics", "subcategory": "charger", "price": 14.99, "rating": 3.9},
+      {"product_id": "sku_cable_usbc_2m", "title": "AmazonBasics USB-C to USB-C Cable 2m", "brand": "AmazonBasics", "category": "electronics", "subcategory": "cable", "price": 8.99, "rating": 4.5}
+    ]
+  },
+  {
+    "order_id": "ord_b_002",
+    "user_id": "user_b",
+    "timestamp": "2026-01-22T12:00:00Z",
+    "items": [
+      {"product_id": "sku_charger_65w_usbc", "title": "UGREEN Nexode 65W USB-C Charger", "brand": "UGREEN", "category": "electronics", "subcategory": "charger", "price": 22.99, "rating": 4.5},
+      {"product_id": "sku_cable_usbc_1m", "title": "Anker USB-C to USB-C Nylon Cable 1m", "brand": "Anker", "category": "electronics", "subcategory": "cable", "price": 6.99, "rating": 4.6}
+    ]
+  },
+  {
+    "order_id": "ord_b_003",
+    "user_id": "user_b",
+    "timestamp": "2026-02-05T15:20:00Z",
+    "items": [
+      {"product_id": "sku_phone_stand", "title": "Lamicall Adjustable Phone Stand", "brand": "Lamicall", "category": "electronics", "subcategory": "stand", "price": 12.99, "rating": 4.5},
+      {"product_id": "sku_usb_hub_4port", "title": "Anker 4-Port USB 3.0 Hub", "brand": "Anker", "category": "electronics", "subcategory": "usb_hub", "price": 13.99, "rating": 4.6}
+    ]
+  },
+  {
+    "order_id": "ord_b_004",
+    "user_id": "user_b",
+    "timestamp": "2026-02-28T10:00:00Z",
+    "items": [
+      {"product_id": "sku_power_bank_10k", "title": "Baseus 10000mAh Slim Power Bank", "brand": "Baseus", "category": "electronics", "subcategory": "power_bank", "price": 24.99, "rating": 4.4}
+    ]
+  },
+  {
+    "order_id": "ord_b_005",
+    "user_id": "user_b",
+    "timestamp": "2026-03-15T14:00:00Z",
+    "items": [
+      {"product_id": "sku_screen_protector", "title": "amFilm Screen Protector (Universal 14in)", "brand": "amFilm", "category": "electronics", "subcategory": "screen_protector", "price": 9.99, "rating": 4.3},
+      {"product_id": "sku_laptop_sleeve", "title": "Inateck Laptop Sleeve 14 inch", "brand": "Inateck", "category": "electronics", "subcategory": "laptop_bag", "price": 16.99, "rating": 4.5}
+    ]
+  },
+  {
+    "order_id": "ord_b_006",
+    "user_id": "user_b",
+    "timestamp": "2026-04-05T11:30:00Z",
+    "items": [
+      {"product_id": "sku_home_storage_box_03_sterilite_66qt_stackable", "title": "Sterilite 66Qt Stackable", "brand": "Sterilite", "category": "home", "subcategory": "storage_box", "price": 11.90, "rating": 4.5},
+      {"product_id": "sku_charger_30w_usbc", "title": "Belkin 30W USB-C PD Charger", "brand": "Belkin", "category": "electronics", "subcategory": "charger", "price": 17.99, "rating": 4.3}
+    ]
+  },
+  {
+    "order_id": "ord_d_001",
+    "user_id": "user_d",
+    "timestamp": "2026-01-06T08:00:00Z",
+    "items": [
+      {"product_id": "sku_yoga_mat_lululemon", "title": "Lululemon The Reversible Mat 5mm", "brand": "Lululemon", "category": "outdoor_sports", "subcategory": "yoga_mat", "price": 78.00, "rating": 4.7},
+      {"product_id": "sku_resistance_band_ua", "title": "Under Armour Resistance Band Set", "brand": "Under Armour", "category": "outdoor_sports", "subcategory": "resistance_band", "price": 29.99, "rating": 4.5},
+      {"product_id": "sku_jump_rope_crossrope", "title": "Crossrope Get Lean Jump Rope", "brand": "Crossrope", "category": "outdoor_sports", "subcategory": "jump_rope", "price": 45.00, "rating": 4.6}
+    ]
+  },
+  {
+    "order_id": "ord_d_002",
+    "user_id": "user_d",
+    "timestamp": "2026-01-22T09:30:00Z",
+    "items": [
+      {"product_id": "sku_garmin_forerunner255", "title": "Garmin Forerunner 255 GPS Running Watch", "brand": "Garmin", "category": "mobile_wearable", "subcategory": "fitness_tracker", "price": 129.99, "rating": 4.8},
+      {"product_id": "sku_protein_optimum_gold", "title": "Optimum Nutrition Gold Standard Whey 5lb", "brand": "Optimum Nutrition", "category": "outdoor_sports", "subcategory": "protein_supplement", "price": 59.99, "rating": 4.7}
+    ]
+  },
+  {
+    "order_id": "ord_d_003",
+    "user_id": "user_d",
+    "timestamp": "2026-02-08T11:00:00Z",
+    "items": [
+      {"product_id": "sku_nalgene_32oz_bottle", "title": "Nalgene Wide Mouth Water Bottle 32oz", "brand": "Nalgene", "category": "outdoor_sports", "subcategory": "water_bottle", "price": 14.99, "rating": 4.8},
+      {"product_id": "sku_jabra_elite_active", "title": "Jabra Elite Active 8 Sport Earbuds", "brand": "Jabra", "category": "audio_video", "subcategory": "earbuds", "price": 99.99, "rating": 4.5}
+    ]
+  },
+  {
+    "order_id": "ord_d_004",
+    "user_id": "user_d",
+    "timestamp": "2026-02-25T14:00:00Z",
+    "items": [
+      {"product_id": "sku_osprey_manta28", "title": "Osprey Manta 28 Hydration Backpack", "brand": "Osprey", "category": "outdoor_sports", "subcategory": "hiking_backpack", "price": 130.00, "rating": 4.8},
+      {"product_id": "sku_sleeping_bag_ua_coldgear", "title": "Under Armour Coldgear Infrared Sleeping Bag", "brand": "Under Armour", "category": "outdoor_sports", "subcategory": "sleeping_bag", "price": 89.99, "rating": 4.3}
+    ]
+  },
+  {
+    "order_id": "ord_d_005",
+    "user_id": "user_d",
+    "timestamp": "2026-03-12T16:00:00Z",
+    "items": [
+      {"product_id": "sku_theragun_mini", "title": "Theragun Mini Percussion Massage Gun", "brand": "Therabody", "category": "personal_care", "subcategory": "massage_gun", "price": 99.00, "rating": 4.6},
+      {"product_id": "sku_vitaminc_naturemade", "title": "Nature Made Vitamin C 1000mg 300 count", "brand": "Nature Made", "category": "personal_care", "subcategory": "vitamin_supplement", "price": 19.99, "rating": 4.7}
+    ]
+  },
+  {
+    "order_id": "ord_e_001",
+    "user_id": "user_e",
+    "timestamp": "2026-01-07T10:00:00Z",
+    "items": [
+      {"product_id": "sku_lecreuset_dutch_oven", "title": "Le Creuset 5.5qt Enameled Cast Iron Dutch Oven", "brand": "Le Creuset", "category": "kitchen", "subcategory": "cookware", "price": 279.95, "rating": 4.9},
+      {"product_id": "sku_wusthof_classic_8in", "title": "Wusthof Classic 8-inch Chef's Knife", "brand": "Wusthof", "category": "kitchen", "subcategory": "kitchen_knife", "price": 149.95, "rating": 4.9},
+      {"product_id": "sku_oxo_bamboo_board", "title": "OXO Good Grips Bamboo Cutting Board", "brand": "OXO", "category": "kitchen", "subcategory": "cutting_board", "price": 34.99, "rating": 4.7}
+    ]
+  },
+  {
+    "order_id": "ord_e_002",
+    "user_id": "user_e",
+    "timestamp": "2026-01-20T09:00:00Z",
+    "items": [
+      {"product_id": "sku_breville_barista", "title": "Breville Barista Express Espresso Machine", "brand": "Breville", "category": "kitchen", "subcategory": "coffee_tea_maker", "price": 249.95, "rating": 4.8},
+      {"product_id": "sku_lavazza_espresso_1kg", "title": "Lavazza Super Crema Espresso Beans 1kg", "brand": "Lavazza", "category": "grocery", "subcategory": "coffee", "price": 24.99, "rating": 4.7},
+      {"product_id": "sku_harney_sons_tea", "title": "Harney & Sons Hot Cinnamon Spice Tea 50ct", "brand": "Harney & Sons", "category": "grocery", "subcategory": "tea", "price": 11.99, "rating": 4.8}
+    ]
+  },
+  {
+    "order_id": "ord_e_003",
+    "user_id": "user_e",
+    "timestamp": "2026-02-04T14:30:00Z",
+    "items": [
+      {"product_id": "sku_rxbar_variety_12", "title": "RXBAR Whole Food Protein Bars Variety 12ct", "brand": "RXBAR", "category": "grocery", "subcategory": "protein_bars", "price": 22.49, "rating": 4.6},
+      {"product_id": "sku_bob_red_mill_oats", "title": "Bob's Red Mill Extra Thick Rolled Oats 5lb", "brand": "Bob's Red Mill", "category": "grocery", "subcategory": "pantry_staples", "price": 8.99, "rating": 4.8},
+      {"product_id": "sku_terra_chips", "title": "Terra Original Chips 6oz", "brand": "Terra", "category": "grocery", "subcategory": "snacks", "price": 4.99, "rating": 4.5}
+    ]
+  },
+  {
+    "order_id": "ord_e_004",
+    "user_id": "user_e",
+    "timestamp": "2026-02-22T11:00:00Z",
+    "items": [
+      {"product_id": "sku_cuisinart_food_processor", "title": "Cuisinart 14-Cup Food Processor", "brand": "Cuisinart", "category": "kitchen", "subcategory": "kitchen_appliance", "price": 199.95, "rating": 4.7},
+      {"product_id": "sku_oxo_kitchen_scale", "title": "OXO Good Grips 11lb Food Scale with Timer", "brand": "OXO", "category": "kitchen", "subcategory": "kitchen_scale_timer", "price": 49.95, "rating": 4.7}
+    ]
+  },
+  {
+    "order_id": "ord_e_005",
+    "user_id": "user_e",
+    "timestamp": "2026-03-08T15:00:00Z",
+    "items": [
+      {"product_id": "sku_oxo_utensil_set", "title": "OXO Good Grips 15-Piece Utensil Set", "brand": "OXO", "category": "kitchen", "subcategory": "kitchen_utensil", "price": 39.95, "rating": 4.6},
+      {"product_id": "sku_glad_press_seal_wrap", "title": "Glad Press'n Seal Wrap 140sqft", "brand": "Glad", "category": "kitchen", "subcategory": "food_storage_wrap", "price": 7.99, "rating": 4.5}
+    ]
+  },
+  {
+    "order_id": "ord_f_001",
+    "user_id": "user_f",
+    "timestamp": "2026-01-10T10:00:00Z",
+    "items": [
+      {"product_id": "sku_elgato_key_light", "title": "Elgato Key Light 45W LED Panel", "brand": "Elgato", "category": "content_creation", "subcategory": "ring_light", "price": 199.99, "rating": 4.7},
+      {"product_id": "sku_shure_mv7_mic", "title": "Shure MV7 USB/XLR Dynamic Podcast Microphone", "brand": "Shure", "category": "audio_video", "subcategory": "microphone", "price": 249.00, "rating": 4.8},
+      {"product_id": "sku_joby_gorilla_tripod", "title": "Joby GorillaPod 3K Flexible Mini Tripod", "brand": "Joby", "category": "content_creation", "subcategory": "tripod", "price": 69.95, "rating": 4.6}
+    ]
+  },
+  {
+    "order_id": "ord_f_002",
+    "user_id": "user_f",
+    "timestamp": "2026-01-28T12:00:00Z",
+    "items": [
+      {"product_id": "sku_razer_kraken_headset", "title": "Razer Kraken X USB Gaming Headset", "brand": "Razer", "category": "gaming", "subcategory": "gaming_headset", "price": 49.99, "rating": 4.4},
+      {"product_id": "sku_razer_huntsman_v3", "title": "Razer Huntsman V3 Pro TKL Keyboard", "brand": "Razer", "category": "gaming", "subcategory": "gaming_keyboard", "price": 199.99, "rating": 4.7},
+      {"product_id": "sku_razer_viper_mouse", "title": "Razer Viper V3 HyperSpeed Wireless Mouse", "brand": "Razer", "category": "gaming", "subcategory": "gaming_mouse", "price": 79.99, "rating": 4.6}
+    ]
+  },
+  {
+    "order_id": "ord_f_003",
+    "user_id": "user_f",
+    "timestamp": "2026-02-12T09:00:00Z",
+    "items": [
+      {"product_id": "sku_elgato_4k60_mk2", "title": "Elgato 4K60 Pro MK.2 Capture Card", "brand": "Elgato", "category": "content_creation", "subcategory": "capture_card", "price": 249.99, "rating": 4.6},
+      {"product_id": "sku_elgato_stream_deck_mk2", "title": "Elgato Stream Deck MK.2 15-key", "brand": "Elgato", "category": "content_creation", "subcategory": "stream_deck", "price": 149.99, "rating": 4.8}
+    ]
+  },
+  {
+    "order_id": "ord_f_004",
+    "user_id": "user_f",
+    "timestamp": "2026-02-28T14:00:00Z",
+    "items": [
+      {"product_id": "sku_sony_xb43_speaker", "title": "Sony SRS-XB43 Extra Bass Bluetooth Speaker", "brand": "Sony", "category": "audio_video", "subcategory": "bluetooth_speaker", "price": 148.00, "rating": 4.6},
+      {"product_id": "sku_sony_wh1000xm5", "title": "Sony WH-1000XM5 Wireless Noise Canceling Headphones", "brand": "Sony", "category": "audio_video", "subcategory": "headphones", "price": 279.99, "rating": 4.8}
+    ]
+  },
+  {
+    "order_id": "ord_f_005",
+    "user_id": "user_f",
+    "timestamp": "2026-03-15T16:00:00Z",
+    "items": [
+      {"product_id": "sku_elgato_master_mount", "title": "Elgato Master Mount L Multi-Mount Arm", "brand": "Elgato", "category": "content_creation", "subcategory": "creator_lighting", "price": 79.99, "rating": 4.5},
+      {"product_id": "sku_lowepro_camera_bag", "title": "Lowepro ProTactic BP 350 AW II Camera Bag", "brand": "Lowepro", "category": "content_creation", "subcategory": "camera_bag", "price": 149.95, "rating": 4.6}
+    ]
+  }
+]
+

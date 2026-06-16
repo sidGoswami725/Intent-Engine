@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intent Engine — AI Commerce</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html, body {
+      background: #0F1013;
+      background-image:
+        radial-gradient(ellipse 70% 55% at 8% 15%, rgba(255,153,0,0.055) 0%, transparent 60%),
+        radial-gradient(ellipse 55% 45% at 92% 85%, rgba(99,179,237,0.04) 0%, transparent 55%),
+        radial-gradient(ellipse 40% 35% at 50% 50%, rgba(255,255,255,0.01) 0%, transparent 70%);
+      background-attachment: fixed;
+    }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      color: #EEEEF0;
+    }
+    * { -webkit-tap-highlight-color: transparent; }
+    ::selection { background: rgba(255,153,0,0.28); color: #EEEEF0; }
+
+    button:focus-visible, a:focus-visible, input:focus-visible {
+      outline: 2px solid rgba(255,153,0,0.75);
+      outline-offset: 2px;
+      border-radius: 6px;
+    }
+
+    @keyframes fadeUp    { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @keyframes fadeIn    { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes riseIn    { from { opacity: 0; transform: translateY(22px) scale(.984); } to { opacity: 1; transform: none; } }
+    @keyframes crystal   { 0% { opacity: 0; transform: scale(.80); filter: blur(4px); } 65% { opacity: 1; filter: blur(0); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes pop       { from { opacity: 0; transform: scale(.35); } to { opacity: 1; transform: scale(1); } }
+    @keyframes slideLeft { from { transform: translateX(100%); } to { transform: none; } }
+    @keyframes shimmer   { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+    @keyframes float     { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    @keyframes glowPulse { 0%, 100% { opacity: 0.3; transform: scale(1); } 50% { opacity: 0.65; transform: scale(1.12); } }
+    @keyframes orbitGlow { 0%, 100% { opacity: 0.12; transform: scale(1); } 50% { opacity: 0.30; transform: scale(1.08); } }
+    @keyframes dotPulse  { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes lineGrow  { from { width: 0%; } to { width: 100%; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.10); border-radius: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+
+    .overflow-y-auto::-webkit-scrollbar { width: 5px; }
+    .overflow-y-auto::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.10); border-radius: 8px; }
+    .overflow-y-auto::-webkit-scrollbar-track { background: transparent; }
+
+    /* Glass card */
+    .glass {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .glass-elevated {
+      background: rgba(255,255,255,0.065);
+      border: 1px solid rgba(255,255,255,0.11);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    /* Gradient text */
+    .text-gradient {
+      background: linear-gradient(140deg, #EEEEF0 0%, rgba(238,238,240,0.60) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .text-gradient-accent {
+      background: linear-gradient(140deg, #FFBE59 0%, #FF9900 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Shimmer skeleton */
+    .shimmer {
+      background: linear-gradient(90deg,
+        rgba(255,255,255,0.03) 25%,
+        rgba(255,255,255,0.07) 50%,
+        rgba(255,255,255,0.03) 75%);
+      background-size: 200% 100%;
+      animation: shimmer 2s ease-in-out infinite;
+    }
+
+    /* Glow button */
+    .btn-glow {
+      box-shadow: 0 0 22px rgba(255,153,0,0.32), 0 4px 14px rgba(255,153,0,0.20);
+      transition: box-shadow 0.2s ease;
+    }
+    .btn-glow:hover {
+      box-shadow: 0 0 32px rgba(255,153,0,0.44), 0 6px 22px rgba(255,153,0,0.30);
+    }
+
+    /* Input glow on focus-within */
+    .input-wrap:focus-within {
+      box-shadow: 0 0 0 3px rgba(255,153,0,0.18), 0 10px 38px rgba(0,0,0,0.30);
+    }
+
+    /* Noise texture overlay for depth */
+    .noise-overlay::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      opacity: 0.025;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!--
+    HOW TO CONNECT TO YOUR LOCAL BACKEND
+    =====================================
+    By default this runs in FIXTURE_MODE (hardcoded demo data).
+    To use your real backend, open the app with:
+
+      index.html?fixtures=0&api=http://localhost:8000
+
+    To also connect the Context Engine (magic link + calendar):
+      index.html?fixtures=0&api=http://localhost:8000&context_api=http://localhost:8001
+
+    Auth: On first load you'll see a login/signup screen.
+    Use any email/password to sign up, or click "Continue as Guest".
+    Seed demo users can be accessed via the persona switcher (A–F/Guest) in the top bar.
+
+    Persona seed data (from identity store):
+      user_a = Alex   (Premium, Apple / Logitech affinity)
+      user_b = Blake  (Budget, low-price focus)
+      user_c = Charlie (New user, no history — cold-start)
+      user_d = Dana   (Fitness, outdoor_sports affinity)
+      user_e = Evan   (Chef, kitchen / grocery affinity)
+      user_f = Fiona  (Creator, content_creation / gaming / audio)
+      Guest  = anonymous (no header)
+  -->
+
+  <!-- React + Babel (pinned) -->
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <!-- data + API (plain JS) -->
+  <script src="data.js?v=3"></script>
+  <script src="api.js?v=3"></script>
+
+  <!-- components (Babel/JSX) — order matters: ui primitives first, then features, then app -->
+  <script type="text/babel" src="tweaks-panel.jsx?v=3"></script>
+  <script type="text/babel" src="ui.jsx?v=3"></script>
+  <script type="text/babel" src="auth.jsx?v=3"></script>
+  <script type="text/babel" src="home.jsx?v=3"></script>
+  <script type="text/babel" src="engine.jsx?v=3"></script>
+  <script type="text/babel" src="decision.jsx?v=3"></script>
+  <script type="text/babel" src="overlays.jsx?v=3"></script>
+  <script type="text/babel" src="profile.jsx?v=3"></script>
+  <script type="text/babel" src="orders.jsx?v=3"></script>
+  <script type="text/babel" src="app.jsx?v=3"></script>
+
+  <style id="__om-edit-overrides"></style>
+</body>
+</html>

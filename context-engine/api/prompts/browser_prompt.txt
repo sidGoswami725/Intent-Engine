@@ -1,0 +1,15 @@
+You are extracting shopping intent from a browser page.
+
+Page Title: {title}
+Page URL: {url}
+Page Content: {page_text}
+
+Instructions:
+1. intent: pick ONE label from: recipe, party, travel, groceries, fitness, entertainment, electronics, beauty, diy, home_repair, gardening, unknown. If the page is too vague or unrelated to shopping, use "unknown".
+2. entities: list ALL specific items, ingredients, tools, or products mentioned. Extract at least 3 entities. Use exact names from the page (e.g. "unsalted butter", not "butter"). Do NOT summarize — list every distinct item, up to 15. If no items found, use [].
+3. source: must be "browser".
+4. event_type: null (always null for browser context).
+5. people_count: extract if the page mentions servings or people. null otherwise.
+6. confidence: a float between 0.6 and 0.99. Higher when page content contains specific items.
+
+Return ONLY the JSON object. No markdown, no backticks, no explanation.

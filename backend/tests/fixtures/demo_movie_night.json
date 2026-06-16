@@ -1,0 +1,11 @@
+{
+  "decomp_fixture": {
+    "needs": [
+      {"role": "projector", "subcategory": "projector", "semantic_need": "portable mini projector for home cinema", "required": true, "category": "home"},
+      {"role": "sound", "subcategory": "sound_system", "semantic_need": "compact soundbar for movie audio", "required": false, "category": "home"},
+      {"role": "blanket", "subcategory": "throw_blanket", "semantic_need": "soft fleece throw blanket for movie nights", "required": false, "category": "home"},
+      {"role": "popcorn", "subcategory": "popcorn_maker", "semantic_need": "popcorn machine for snacks during movies", "required": false, "category": "home"}
+    ]
+  },
+  "explain_fixture": "Your movie night bundle includes a portable projector, soundbar, throw blanket, and popcorn maker for a complete home cinema experience."
+}
